@@ -14,4 +14,4 @@
 2. Research search algorithms
 
 
-Meeting adjourns at 3:45 pm
+Meeting adjourns at 4:45 pm
