@@ -12,6 +12,7 @@
 -NEEDS
 1. Task list
 2. Research search algorithms
+3. Research social and cultlural factors of a Computer Parts E-Commerce website
 
 
 Meeting adjourns at 4:45 pm
