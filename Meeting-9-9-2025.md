@@ -9,4 +9,9 @@
 - Tirian informs team of various search algorithms
 
 
+-NEEDS
+1. Task list
+2. Research search algorithms
+
+
 Meeting adjourns at 3:45 pm
