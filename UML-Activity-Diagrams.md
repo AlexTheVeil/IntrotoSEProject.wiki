@@ -9,3 +9,4 @@
 ![act dia - acc create](https://github.com/user-attachments/assets/fdbfd186-d53f-416b-8c9c-352a5515ecd8)
 ![act dia -  profile](https://github.com/user-attachments/assets/c5114609-5122-4cb1-9ead-d72c554e19b8)
 ![act dia -  webpage](https://github.com/user-attachments/assets/e47091bd-cd2b-494f-90fe-470ddd9532df)
+![act dia -  seller create](https://github.com/user-attachments/assets/aedb800c-8567-4916-aebb-ab06285398f6)
