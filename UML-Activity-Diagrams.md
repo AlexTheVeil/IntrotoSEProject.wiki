@@ -6,6 +6,5 @@
 ![act dia -  profile](https://github.com/user-attachments/assets/59565ecd-5dcd-4cfd-b1f6-60776c97d117)
 ![act dia - checkout](https://github.com/user-attachments/assets/51f7c470-ae4b-4dd5-8a0e-34314d3fcd1e)
 ![act dia - list create](https://github.com/user-attachments/assets/047ffd99-35e4-44dd-ae05-26396a714c1c)
-
 ![act dia - page input](https://github.com/user-attachments/assets/2ad5ecee-61c1-44f0-9fc6-ecab04580444)
-
+![act dia - list detail](https://github.com/user-attachments/assets/3c6984c8-5227-4e92-a03a-8702fee52879)
