@@ -10,3 +10,4 @@
 ![act dia -  profile](https://github.com/user-attachments/assets/c5114609-5122-4cb1-9ead-d72c554e19b8)
 ![act dia -  webpage](https://github.com/user-attachments/assets/e47091bd-cd2b-494f-90fe-470ddd9532df)
 ![act dia -  seller create](https://github.com/user-attachments/assets/aedb800c-8567-4916-aebb-ab06285398f6)
+![act dia - comp order](https://github.com/user-attachments/assets/04bafa1b-de55-4b38-815b-42b2b73ba03a)
