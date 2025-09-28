@@ -4,3 +4,4 @@
 ![act dia - checkout](https://github.com/user-attachments/assets/39def55f-4c78-4a75-bac1-29f7d2b14d96)
 ![act dia - homepage](https://github.com/user-attachments/assets/1d9b66fd-35cd-4dbf-bf81-dc64261d35a9)
 ![act dia - address](https://github.com/user-attachments/assets/382c4247-2aea-4330-bcb6-2d4ca2fc3411)
+![act dia -  profile](https://github.com/user-attachments/assets/59565ecd-5dcd-4cfd-b1f6-60776c97d117)
