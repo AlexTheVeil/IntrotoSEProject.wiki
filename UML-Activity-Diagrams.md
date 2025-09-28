@@ -12,3 +12,4 @@
 ![act dia - review page](https://github.com/user-attachments/assets/e9b9fd27-0e5f-4799-8709-84dfe9b78495)
 ![act dia - order page](https://github.com/user-attachments/assets/e300ec95-9bd8-4dca-86ac-f10c627d2421)
 ![act dia - list detail](https://github.com/user-attachments/assets/b805a0f0-b558-48b4-9b1a-58cadc23fbb3)
+![act dia - admin](https://github.com/user-attachments/assets/06e12e65-622d-48d8-8619-21a7cc7d43cb)
