@@ -10,5 +10,5 @@
 ![act dia -  profile](https://github.com/user-attachments/assets/c5114609-5122-4cb1-9ead-d72c554e19b8)
 ![act dia -  webpage](https://github.com/user-attachments/assets/e47091bd-cd2b-494f-90fe-470ddd9532df)
 ![act dia -  seller create](https://github.com/user-attachments/assets/aedb800c-8567-4916-aebb-ab06285398f6)
-![act dia - comp order](https://github.com/user-attachments/assets/04bafa1b-de55-4b38-815b-42b2b73ba03a)
 ![act dia - review page](https://github.com/user-attachments/assets/e9b9fd27-0e5f-4799-8709-84dfe9b78495)
+![act dia - order page](https://github.com/user-attachments/assets/e300ec95-9bd8-4dca-86ac-f10c627d2421)
