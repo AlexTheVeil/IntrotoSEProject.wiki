@@ -1,3 +1,3 @@
 
-<img width="671" height="890" alt="High Level Architecture Diagram drawio" src="https://github.com/user-attachments/assets/1354e575-d744-46e8-8db9-ff63acc18f49" />
 
+<img width="671" height="890" alt="High Level Architecture Diagram drawio" src="https://github.com/user-attachments/assets/bf297063-c9db-42a9-986d-64a517b9da10" />
