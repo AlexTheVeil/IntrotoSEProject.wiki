@@ -1,4 +1,2 @@
 
-
-
-<img width="671" height="890" alt="High Level Architecture Diagram drawio" src="https://github.com/user-attachments/assets/cf5928d9-2dd0-4ea3-93b5-74a53659edb4" />
+<img width="671" height="890" alt="High Level Architecture Diagram drawio" src="https://github.com/user-attachments/assets/1a5a1643-f330-4782-ab62-8973afd66a2d" />
